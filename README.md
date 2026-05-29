@@ -217,7 +217,7 @@ Pre-generated results are available in `artifacts/experiments/paper_tables_20260
 
 ---
 
-## Dataset
+## Dataset EMDI-21
 
 The package includes the full dataset: **91 images** across **5 coarse categories** and **21 fine-grained defect classes** from real electronic manufacturing production lines.
 

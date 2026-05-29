@@ -1,0 +1,30 @@
+{
+  "type": "feature_classifier",
+  "feature_archs": [
+    "resnet18",
+    "efficientnet_v2_s"
+  ],
+  "classifier": "logreg",
+  "class_names": [
+    "SMD",
+    "THD",
+    "压接件",
+    "结构件",
+    "板材外观"
+  ],
+  "class_counts": {
+    "SMD": 21,
+    "THD": 14,
+    "压接件": 17,
+    "结构件": 20,
+    "板材外观": 19
+  },
+  "image_size": 224,
+  "tta": "flips",
+  "add_handcrafted": true,
+  "train_size": 73,
+  "val_size": 18,
+  "train_accuracy": 0.9452054794520548,
+  "val_accuracy": 1.0,
+  "val_misclassified": []
+}

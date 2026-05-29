@@ -1,0 +1,177 @@
+[
+  {
+    "group": "Pure CNN Baselines",
+    "name": "ResNet18 finetune",
+    "note": "pretrained backbone + frozen-start finetune",
+    "train_accuracy": 0.9863013698630136,
+    "val_accuracy": 0.8888888888888888,
+    "macro_f1": 0.8857142857142858,
+    "balanced_acc": 0.9,
+    "correct": 16,
+    "total": 18,
+    "misclassified": [
+      {
+        "path": "D:\\VLM\\板材外观\\变形\\367.png",
+        "true_label": "板材外观",
+        "predicted_label": "压接件"
+      },
+      {
+        "path": "D:\\VLM\\结构件\\安装孔\\655.png",
+        "true_label": "结构件",
+        "predicted_label": "THD"
+      }
+    ]
+  },
+  {
+    "group": "Pure CNN Baselines",
+    "name": "EfficientNetV2-S finetune",
+    "note": "pretrained backbone + frozen-start finetune",
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.7777777777777778,
+    "macro_f1": 0.7761904761904762,
+    "balanced_acc": 0.8,
+    "correct": 14,
+    "total": 18,
+    "misclassified": [
+      {
+        "path": "D:\\VLM\\SMD\\SMD旋出\\76.png",
+        "true_label": "SMD",
+        "predicted_label": "压接件"
+      },
+      {
+        "path": "D:\\VLM\\板材外观\\变形\\367.png",
+        "true_label": "板材外观",
+        "predicted_label": "压接件"
+      },
+      {
+        "path": "D:\\VLM\\结构件\\安装孔\\655.png",
+        "true_label": "结构件",
+        "predicted_label": "THD"
+      },
+      {
+        "path": "D:\\VLM\\SMD\\SMD受扰焊点\\663.png",
+        "true_label": "SMD",
+        "predicted_label": "板材外观"
+      }
+    ]
+  },
+  {
+    "group": "Hybrid Router Ablations",
+    "name": "Single backbone: ResNet18 features",
+    "note": "logreg, TTA flips, no handcrafted, no post rules",
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.7777777777777778,
+    "macro_f1": 0.7857142857142858,
+    "balanced_acc": 0.7833333333333333,
+    "correct": 14,
+    "total": 18,
+    "misclassified": [
+      {
+        "path": "D:\\VLM\\压接件\\金手指\\601.png",
+        "true_label": "压接件",
+        "predicted_label": "板材外观"
+      },
+      {
+        "path": "D:\\VLM\\板材外观\\变形\\367.png",
+        "true_label": "板材外观",
+        "predicted_label": "压接件"
+      },
+      {
+        "path": "D:\\VLM\\结构件\\安装孔\\655.png",
+        "true_label": "结构件",
+        "predicted_label": "板材外观"
+      },
+      {
+        "path": "D:\\VLM\\板材外观\\污染\\717.png",
+        "true_label": "板材外观",
+        "predicted_label": "压接件"
+      }
+    ]
+  },
+  {
+    "group": "Hybrid Router Ablations",
+    "name": "Single backbone: EfficientNetV2-S features",
+    "note": "logreg, TTA flips, no handcrafted, no post rules",
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.8333333333333334,
+    "macro_f1": 0.8377777777777776,
+    "balanced_acc": 0.8333333333333333,
+    "correct": 15,
+    "total": 18,
+    "misclassified": [
+      {
+        "path": "D:\\VLM\\SMD\\SMD旋出\\76.png",
+        "true_label": "SMD",
+        "predicted_label": "板材外观"
+      },
+      {
+        "path": "D:\\VLM\\板材外观\\变形\\367.png",
+        "true_label": "板材外观",
+        "predicted_label": "结构件"
+      },
+      {
+        "path": "D:\\VLM\\THD\\THD元件损伤\\342.png",
+        "true_label": "THD",
+        "predicted_label": "SMD"
+      }
+    ]
+  },
+  {
+    "group": "Hybrid Router Ablations",
+    "name": "Dual backbone fusion",
+    "note": "resnet18 + efficientnet_v2_s, logreg, TTA flips",
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.8333333333333334,
+    "macro_f1": 0.8314285714285713,
+    "balanced_acc": 0.8333333333333333,
+    "correct": 15,
+    "total": 18,
+    "misclassified": [
+      {
+        "path": "D:\\VLM\\SMD\\SMD旋出\\76.png",
+        "true_label": "SMD",
+        "predicted_label": "压接件"
+      },
+      {
+        "path": "D:\\VLM\\板材外观\\变形\\367.png",
+        "true_label": "板材外观",
+        "predicted_label": "压接件"
+      },
+      {
+        "path": "D:\\VLM\\THD\\THD元件损伤\\342.png",
+        "true_label": "THD",
+        "predicted_label": "SMD"
+      }
+    ]
+  },
+  {
+    "group": "Hybrid Router Ablations",
+    "name": "Dual backbone + handcrafted",
+    "note": "fusion + handcrafted features, no post rules",
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.9444444444444444,
+    "macro_f1": 0.9428571428571428,
+    "balanced_acc": 0.95,
+    "correct": 17,
+    "total": 18,
+    "misclassified": [
+      {
+        "path": "D:\\VLM\\板材外观\\变形\\367.png",
+        "true_label": "板材外观",
+        "predicted_label": "压接件"
+      }
+    ]
+  },
+  {
+    "group": "Hybrid Router Ablations",
+    "name": "Dual backbone + handcrafted + post rules",
+    "note": "full hybrid router",
+    "train_accuracy": 0.9452054794520548,
+    "val_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "balanced_acc": 1.0,
+    "correct": 18,
+    "total": 18,
+    "misclassified": []
+  }
+]

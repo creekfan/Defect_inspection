@@ -1,0 +1,1146 @@
+{
+  "coarse_results": {
+    "CNN-Coarse Baseline": {
+      "accuracy": 0.8888888888888888,
+      "macro_f1": 0.8857142857142858,
+      "balanced_acc": 0.9,
+      "train_size": 73,
+      "val_size": 18,
+      "pred_rows": [
+        {
+          "path": "D:\\VLM\\结构件\\安装孔\\518.png",
+          "true_label": "结构件",
+          "pred_label": "结构件"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\板边分层\\362.png",
+          "true_label": "板材外观",
+          "pred_label": "板材外观"
+        },
+        {
+          "path": "D:\\VLM\\THD\\THD引线\\688.png",
+          "true_label": "THD",
+          "pred_label": "THD"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD胶点\\587.png",
+          "true_label": "SMD",
+          "pred_label": "SMD"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\端子\\500.png",
+          "true_label": "结构件",
+          "pred_label": "结构件"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD受扰焊点\\664.png",
+          "true_label": "SMD",
+          "pred_label": "SMD"
+        },
+        {
+          "path": "D:\\VLM\\压接件\\金手指\\601.png",
+          "true_label": "压接件",
+          "pred_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD旋出\\76.png",
+          "true_label": "SMD",
+          "pred_label": "SMD"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\板边分层\\580.png",
+          "true_label": "板材外观",
+          "pred_label": "板材外观"
+        },
+        {
+          "path": "D:\\VLM\\压接件\\壳体缺陷\\479.png",
+          "true_label": "压接件",
+          "pred_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\压接件\\壳体缺陷\\533.png",
+          "true_label": "压接件",
+          "pred_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\变形\\367.png",
+          "true_label": "板材外观",
+          "pred_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\THD\\THD元件损伤\\342.png",
+          "true_label": "THD",
+          "pred_label": "THD"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\安装孔\\655.png",
+          "true_label": "结构件",
+          "pred_label": "THD"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\导线\\436.png",
+          "true_label": "结构件",
+          "pred_label": "结构件"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD受扰焊点\\663.png",
+          "true_label": "SMD",
+          "pred_label": "SMD"
+        },
+        {
+          "path": "D:\\VLM\\THD\\THD元件损伤\\338.png",
+          "true_label": "THD",
+          "pred_label": "THD"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\污染\\717.png",
+          "true_label": "板材外观",
+          "pred_label": "板材外观"
+        }
+      ],
+      "runtime_seconds": 65.4
+    },
+    "Ours Coarse Router": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "balanced_acc": 1.0,
+      "train_size": 73,
+      "val_size": 18,
+      "pred_rows": [
+        {
+          "path": "D:\\VLM\\结构件\\安装孔\\518.png",
+          "true_label": "结构件",
+          "pred_label": "结构件"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\板边分层\\362.png",
+          "true_label": "板材外观",
+          "pred_label": "板材外观"
+        },
+        {
+          "path": "D:\\VLM\\THD\\THD引线\\688.png",
+          "true_label": "THD",
+          "pred_label": "THD"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD胶点\\587.png",
+          "true_label": "SMD",
+          "pred_label": "SMD"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\端子\\500.png",
+          "true_label": "结构件",
+          "pred_label": "结构件"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD受扰焊点\\664.png",
+          "true_label": "SMD",
+          "pred_label": "SMD"
+        },
+        {
+          "path": "D:\\VLM\\压接件\\金手指\\601.png",
+          "true_label": "压接件",
+          "pred_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD旋出\\76.png",
+          "true_label": "SMD",
+          "pred_label": "SMD"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\板边分层\\580.png",
+          "true_label": "板材外观",
+          "pred_label": "板材外观"
+        },
+        {
+          "path": "D:\\VLM\\压接件\\壳体缺陷\\479.png",
+          "true_label": "压接件",
+          "pred_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\压接件\\壳体缺陷\\533.png",
+          "true_label": "压接件",
+          "pred_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\变形\\367.png",
+          "true_label": "板材外观",
+          "pred_label": "板材外观"
+        },
+        {
+          "path": "D:\\VLM\\THD\\THD元件损伤\\342.png",
+          "true_label": "THD",
+          "pred_label": "THD"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\安装孔\\655.png",
+          "true_label": "结构件",
+          "pred_label": "结构件"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\导线\\436.png",
+          "true_label": "结构件",
+          "pred_label": "结构件"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD受扰焊点\\663.png",
+          "true_label": "SMD",
+          "pred_label": "SMD"
+        },
+        {
+          "path": "D:\\VLM\\THD\\THD元件损伤\\338.png",
+          "true_label": "THD",
+          "pred_label": "THD"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\污染\\717.png",
+          "true_label": "板材外观",
+          "pred_label": "板材外观"
+        }
+      ],
+      "runtime_seconds": null
+    }
+  },
+  "vlm_summaries": {
+    "qwen3-vl-8b-thinking": {
+      "experiment": "qwen3-vl-8b-thinking_20260330",
+      "model": "qwen3-vl-8b-thinking",
+      "datasets": {
+        "SMD": {
+          "report_path": "D:\\VLM\\SMD\\order_opt_results_qwen3_vl_8b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 21,
+          "best_accuracy": 0.7142857142857143,
+          "best_avg_questions": 3.7142857142857144,
+          "best_order": [
+            "glue",
+            "burr",
+            "disturbed",
+            "lift",
+            "bridge",
+            "damage"
+          ],
+          "best_order_named": [
+            "glue(胶点)",
+            "burr(毛刺)",
+            "disturbed(受扰焊点)",
+            "lift(旋出)",
+            "bridge(桥接)",
+            "damage(损坏)"
+          ]
+        },
+        "THD": {
+          "report_path": "D:\\VLM\\THD\\order_opt_results_qwen3_vl_8b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 14,
+          "best_accuracy": 0.8571428571428571,
+          "best_avg_questions": 2.0,
+          "decision_rule": [
+            "若 THD引线=是，则继续判断损伤；损伤=是 判为损伤，否则判为THD引线",
+            "若 THD引线=否，则继续判断焊点裂缝；焊点裂缝=是 判为焊点裂缝，否则判为损伤"
+          ],
+          "misclassified": [
+            {
+              "image": "THD元件损伤/342.png",
+              "true_label": "damage",
+              "pred_label": "lead"
+            },
+            {
+              "image": "THD焊点/56.png",
+              "true_label": "solder_crack",
+              "pred_label": "lead"
+            }
+          ]
+        },
+        "压接件": {
+          "report_path": "D:\\VLM\\压接件\\order_opt_results_qwen3_vl_8b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 17,
+          "best_accuracy": 0.8235294117647058,
+          "best_avg_questions": 1.7058823529411764,
+          "best_order": [
+            "connector",
+            "pin",
+            "gold_finger"
+          ],
+          "best_order_named": [
+            "connector(压接器)",
+            "pin(针体)",
+            "gold_finger(金手指)"
+          ]
+        },
+        "结构件": {
+          "report_path": "D:\\VLM\\结构件\\order_opt_results_qwen3_vl_8b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 20,
+          "best_accuracy": 0.65,
+          "best_avg_questions": 1.75,
+          "best_order": [
+            "mount_hole",
+            "wire",
+            "terminal"
+          ],
+          "best_order_named": [
+            "mount_hole(安装孔)",
+            "wire(导线)",
+            "terminal(端子)"
+          ]
+        },
+        "板材外观": {
+          "report_path": "D:\\VLM\\板材外观\\order_opt_results_qwen3_vl_8b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 19,
+          "best_accuracy": 0.7368421052631579,
+          "best_avg_questions": 2.5789473684210527,
+          "best_order": [
+            "contam",
+            "burn",
+            "deform",
+            "bubble",
+            "conductor",
+            "edge_delam"
+          ],
+          "best_order_named": [
+            "contam(污染)",
+            "burn(烧痕)",
+            "deform(变形)",
+            "bubble(气泡)",
+            "conductor(导体)",
+            "edge_delam(板边分层)"
+          ]
+        }
+      }
+    },
+    "qwen3-vl-8b-instruct": {
+      "experiment": "qwen3-vl-8b-instruct_20260331",
+      "model": "qwen3-vl-8b-instruct",
+      "datasets": {
+        "SMD": {
+          "report_path": "D:\\VLM\\SMD\\order_opt_results_qwen3_vl_8b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 21,
+          "best_accuracy": 0.9523809523809523,
+          "best_avg_questions": 3.619047619047619,
+          "best_order": [
+            "burr",
+            "bridge",
+            "disturbed",
+            "glue",
+            "lift",
+            "damage"
+          ],
+          "best_order_named": [
+            "burr(毛刺)",
+            "bridge(桥接)",
+            "disturbed(受扰焊点)",
+            "glue(胶点)",
+            "lift(旋出)",
+            "damage(损坏)"
+          ]
+        },
+        "THD": {
+          "report_path": "D:\\VLM\\THD\\order_opt_results_qwen3_vl_8b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 14,
+          "best_accuracy": 0.7857142857142857,
+          "best_avg_questions": 2.0,
+          "decision_rule": [
+            "若 THD引线=是，则继续判断损伤；损伤=是 判为损伤，否则判为THD引线",
+            "若 THD引线=否，则继续判断焊点裂缝；焊点裂缝=是 判为焊点裂缝，否则判为损伤"
+          ],
+          "misclassified": [
+            {
+              "image": "THD引线/242.png",
+              "true_label": "lead",
+              "pred_label": "damage"
+            },
+            {
+              "image": "THD焊点/551.png",
+              "true_label": "solder_crack",
+              "pred_label": "lead"
+            },
+            {
+              "image": "THD焊点/56.png",
+              "true_label": "solder_crack",
+              "pred_label": "lead"
+            }
+          ]
+        },
+        "压接件": {
+          "report_path": "D:\\VLM\\压接件\\order_opt_results_qwen3_vl_8b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 17,
+          "best_accuracy": 0.9411764705882353,
+          "best_avg_questions": 1.5294117647058822,
+          "best_order": [
+            "connector",
+            "pin",
+            "gold_finger"
+          ],
+          "best_order_named": [
+            "connector(压接器)",
+            "pin(针体)",
+            "gold_finger(金手指)"
+          ]
+        },
+        "结构件": {
+          "report_path": "D:\\VLM\\结构件\\order_opt_results_qwen3_vl_8b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 20,
+          "best_accuracy": 0.9,
+          "best_avg_questions": 1.65,
+          "best_order": [
+            "wire",
+            "mount_hole",
+            "terminal"
+          ],
+          "best_order_named": [
+            "wire(导线)",
+            "mount_hole(安装孔)",
+            "terminal(端子)"
+          ]
+        },
+        "板材外观": {
+          "report_path": "D:\\VLM\\板材外观\\order_opt_results_qwen3_vl_8b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 19,
+          "best_accuracy": 0.7894736842105263,
+          "best_avg_questions": 2.6842105263157894,
+          "best_order": [
+            "burn",
+            "edge_delam",
+            "contam",
+            "deform",
+            "conductor",
+            "bubble"
+          ],
+          "best_order_named": [
+            "burn(烧痕)",
+            "edge_delam(板边分层)",
+            "contam(污染)",
+            "deform(变形)",
+            "conductor(导体)",
+            "bubble(气泡)"
+          ]
+        }
+      }
+    },
+    "qwen2.5-vl-7b-instruct": {
+      "experiment": "qwen2.5-vl-7b-instruct_20260331",
+      "model": "qwen2.5-vl-7b-instruct",
+      "datasets": {
+        "SMD": {
+          "report_path": "D:\\VLM\\SMD\\order_opt_results_qwen2_5_vl_7b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 21,
+          "best_accuracy": 0.7142857142857143,
+          "best_avg_questions": 2.4285714285714284,
+          "best_order": [
+            "disturbed",
+            "glue",
+            "damage",
+            "lift",
+            "bridge",
+            "burr"
+          ],
+          "best_order_named": [
+            "disturbed(受扰焊点)",
+            "glue(胶点)",
+            "damage(损坏)",
+            "lift(旋出)",
+            "bridge(桥接)",
+            "burr(毛刺)"
+          ]
+        },
+        "THD": {
+          "report_path": "D:\\VLM\\THD\\order_opt_results_qwen2_5_vl_7b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 14,
+          "best_accuracy": 0.6428571428571429,
+          "best_avg_questions": 2.0,
+          "decision_rule": [
+            "若 THD引线=是，则继续判断损伤；损伤=是 判为损伤，否则判为THD引线",
+            "若 THD引线=否，则继续判断焊点裂缝；焊点裂缝=是 判为焊点裂缝，否则判为损伤"
+          ],
+          "misclassified": [
+            {
+              "image": "THD元件损伤/338.png",
+              "true_label": "damage",
+              "pred_label": "lead"
+            },
+            {
+              "image": "THD元件损伤/341.png",
+              "true_label": "damage",
+              "pred_label": "solder_crack"
+            },
+            {
+              "image": "THD元件损伤/342.png",
+              "true_label": "damage",
+              "pred_label": "lead"
+            },
+            {
+              "image": "THD引线/689.png",
+              "true_label": "lead",
+              "pred_label": "damage"
+            },
+            {
+              "image": "THD焊点/551.png",
+              "true_label": "solder_crack",
+              "pred_label": "damage"
+            }
+          ]
+        },
+        "压接件": {
+          "report_path": "D:\\VLM\\压接件\\order_opt_results_qwen2_5_vl_7b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 17,
+          "best_accuracy": 0.8823529411764706,
+          "best_avg_questions": 1.411764705882353,
+          "best_order": [
+            "connector",
+            "pin",
+            "gold_finger"
+          ],
+          "best_order_named": [
+            "connector(压接器)",
+            "pin(针体)",
+            "gold_finger(金手指)"
+          ]
+        },
+        "结构件": {
+          "report_path": "D:\\VLM\\结构件\\order_opt_results_qwen2_5_vl_7b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 20,
+          "best_accuracy": 0.6,
+          "best_avg_questions": 1.45,
+          "best_order": [
+            "terminal",
+            "wire",
+            "mount_hole"
+          ],
+          "best_order_named": [
+            "terminal(端子)",
+            "wire(导线)",
+            "mount_hole(安装孔)"
+          ]
+        },
+        "板材外观": {
+          "report_path": "D:\\VLM\\板材外观\\order_opt_results_qwen2_5_vl_7b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 19,
+          "best_accuracy": 0.6842105263157895,
+          "best_avg_questions": 2.263157894736842,
+          "best_order": [
+            "burn",
+            "contam",
+            "deform",
+            "bubble",
+            "conductor",
+            "edge_delam"
+          ],
+          "best_order_named": [
+            "burn(烧痕)",
+            "contam(污染)",
+            "deform(变形)",
+            "bubble(气泡)",
+            "conductor(导体)",
+            "edge_delam(板边分层)"
+          ]
+        }
+      }
+    },
+    "qwen3-vl-32b-thinking": {
+      "experiment": "qwen3-vl-32b-thinking_20260330",
+      "model": "qwen3-vl-32b-thinking",
+      "datasets": {
+        "SMD": {
+          "report_path": "D:\\VLM\\SMD\\order_opt_results_qwen3_vl_32b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 21,
+          "best_accuracy": 0.9047619047619048,
+          "best_avg_questions": 3.5714285714285716,
+          "best_order": [
+            "bridge",
+            "burr",
+            "disturbed",
+            "glue",
+            "lift",
+            "damage"
+          ],
+          "best_order_named": [
+            "bridge(桥接)",
+            "burr(毛刺)",
+            "disturbed(受扰焊点)",
+            "glue(胶点)",
+            "lift(旋出)",
+            "damage(损坏)"
+          ]
+        },
+        "THD": {
+          "report_path": "D:\\VLM\\THD\\order_opt_results_qwen3_vl_32b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 14,
+          "best_accuracy": 0.9285714285714286,
+          "best_avg_questions": 2.0,
+          "decision_rule": [
+            "若 THD引线=是，则继续判断损伤；损伤=是 判为损伤，否则判为THD引线",
+            "若 THD引线=否，则继续判断焊点裂缝；焊点裂缝=是 判为焊点裂缝，否则判为损伤"
+          ],
+          "misclassified": [
+            {
+              "image": "THD元件损伤/342.png",
+              "true_label": "damage",
+              "pred_label": "solder_crack"
+            }
+          ]
+        },
+        "压接件": {
+          "report_path": "D:\\VLM\\压接件\\order_opt_results_qwen3_vl_32b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 17,
+          "best_accuracy": 0.8823529411764706,
+          "best_avg_questions": 1.588235294117647,
+          "best_order": [
+            "connector",
+            "pin",
+            "gold_finger"
+          ],
+          "best_order_named": [
+            "connector(压接器)",
+            "pin(针体)",
+            "gold_finger(金手指)"
+          ]
+        },
+        "结构件": {
+          "report_path": "D:\\VLM\\结构件\\order_opt_results_qwen3_vl_32b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 20,
+          "best_accuracy": 0.6,
+          "best_avg_questions": 1.6,
+          "best_order": [
+            "mount_hole",
+            "wire",
+            "terminal"
+          ],
+          "best_order_named": [
+            "mount_hole(安装孔)",
+            "wire(导线)",
+            "terminal(端子)"
+          ]
+        },
+        "板材外观": {
+          "report_path": "D:\\VLM\\板材外观\\order_opt_results_qwen3_vl_32b_thinking_20260330\\order_optimization_report.json",
+          "images_used": 19,
+          "best_accuracy": 0.8421052631578947,
+          "best_avg_questions": 2.789473684210526,
+          "best_order": [
+            "edge_delam",
+            "contam",
+            "burn",
+            "deform",
+            "conductor",
+            "bubble"
+          ],
+          "best_order_named": [
+            "edge_delam(板边分层)",
+            "contam(污染)",
+            "burn(烧痕)",
+            "deform(变形)",
+            "conductor(导体)",
+            "bubble(气泡)"
+          ]
+        }
+      }
+    },
+    "qwen3-vl-32b-instruct": {
+      "experiment": "qwen3-vl-32b-instruct_20260331",
+      "model": "qwen3-vl-32b-instruct",
+      "datasets": {
+        "SMD": {
+          "report_path": "D:\\VLM\\SMD\\order_opt_results_qwen3_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 21,
+          "best_accuracy": 0.8571428571428571,
+          "best_avg_questions": 3.3333333333333335,
+          "best_order": [
+            "glue",
+            "burr",
+            "disturbed",
+            "lift",
+            "damage",
+            "bridge"
+          ],
+          "best_order_named": [
+            "glue(胶点)",
+            "burr(毛刺)",
+            "disturbed(受扰焊点)",
+            "lift(旋出)",
+            "damage(损坏)",
+            "bridge(桥接)"
+          ]
+        },
+        "THD": {
+          "report_path": "D:\\VLM\\THD\\order_opt_results_qwen3_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 14,
+          "best_accuracy": 0.8571428571428571,
+          "best_avg_questions": 2.0,
+          "decision_rule": [
+            "若 THD引线=是，则继续判断损伤；损伤=是 判为损伤，否则判为THD引线",
+            "若 THD引线=否，则继续判断焊点裂缝；焊点裂缝=是 判为焊点裂缝，否则判为损伤"
+          ],
+          "misclassified": [
+            {
+              "image": "THD元件损伤/337.png",
+              "true_label": "damage",
+              "pred_label": "solder_crack"
+            },
+            {
+              "image": "THD元件损伤/342.png",
+              "true_label": "damage",
+              "pred_label": "solder_crack"
+            }
+          ]
+        },
+        "压接件": {
+          "report_path": "D:\\VLM\\压接件\\order_opt_results_qwen3_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 17,
+          "best_accuracy": 1.0,
+          "best_avg_questions": 1.5294117647058822,
+          "best_order": [
+            "connector",
+            "pin",
+            "gold_finger"
+          ],
+          "best_order_named": [
+            "connector(压接器)",
+            "pin(针体)",
+            "gold_finger(金手指)"
+          ]
+        },
+        "结构件": {
+          "report_path": "D:\\VLM\\结构件\\order_opt_results_qwen3_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 20,
+          "best_accuracy": 0.75,
+          "best_avg_questions": 1.75,
+          "best_order": [
+            "wire",
+            "mount_hole",
+            "terminal"
+          ],
+          "best_order_named": [
+            "wire(导线)",
+            "mount_hole(安装孔)",
+            "terminal(端子)"
+          ]
+        },
+        "板材外观": {
+          "report_path": "D:\\VLM\\板材外观\\order_opt_results_qwen3_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 19,
+          "best_accuracy": 0.8947368421052632,
+          "best_avg_questions": 3.1578947368421053,
+          "best_order": [
+            "edge_delam",
+            "contam",
+            "burn",
+            "deform",
+            "bubble",
+            "conductor"
+          ],
+          "best_order_named": [
+            "edge_delam(板边分层)",
+            "contam(污染)",
+            "burn(烧痕)",
+            "deform(变形)",
+            "bubble(气泡)",
+            "conductor(导体)"
+          ]
+        }
+      }
+    },
+    "qwen2.5-vl-32b-instruct": {
+      "experiment": "qwen2.5-vl-32b-instruct_20260331",
+      "model": "qwen2.5-vl-32b-instruct",
+      "datasets": {
+        "SMD": {
+          "report_path": "D:\\VLM\\SMD\\order_opt_results_qwen2_5_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 21,
+          "best_accuracy": 0.5238095238095238,
+          "best_avg_questions": 2.142857142857143,
+          "best_order": [
+            "bridge",
+            "glue",
+            "damage",
+            "disturbed",
+            "burr",
+            "lift"
+          ],
+          "best_order_named": [
+            "bridge(桥接)",
+            "glue(胶点)",
+            "damage(损坏)",
+            "disturbed(受扰焊点)",
+            "burr(毛刺)",
+            "lift(旋出)"
+          ]
+        },
+        "THD": {
+          "report_path": "D:\\VLM\\THD\\order_opt_results_qwen2_5_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 14,
+          "best_accuracy": 0.35714285714285715,
+          "best_avg_questions": 2.0,
+          "decision_rule": [
+            "若 THD引线=是，则继续判断损伤；损伤=是 判为损伤，否则判为THD引线",
+            "若 THD引线=否，则继续判断焊点裂缝；焊点裂缝=是 判为焊点裂缝，否则判为损伤"
+          ],
+          "misclassified": [
+            {
+              "image": "THD元件损伤/338.png",
+              "true_label": "damage",
+              "pred_label": "lead"
+            },
+            {
+              "image": "THD元件损伤/341.png",
+              "true_label": "damage",
+              "pred_label": "solder_crack"
+            },
+            {
+              "image": "THD引线/242.png",
+              "true_label": "lead",
+              "pred_label": "damage"
+            },
+            {
+              "image": "THD引线/243.png",
+              "true_label": "lead",
+              "pred_label": "damage"
+            },
+            {
+              "image": "THD引线/688.png",
+              "true_label": "lead",
+              "pred_label": "damage"
+            },
+            {
+              "image": "THD引线/689.png",
+              "true_label": "lead",
+              "pred_label": "damage"
+            },
+            {
+              "image": "THD引线/690.png",
+              "true_label": "lead",
+              "pred_label": "damage"
+            },
+            {
+              "image": "THD焊点/551.png",
+              "true_label": "solder_crack",
+              "pred_label": "damage"
+            },
+            {
+              "image": "THD焊点/56.png",
+              "true_label": "solder_crack",
+              "pred_label": "damage"
+            }
+          ]
+        },
+        "压接件": {
+          "report_path": "D:\\VLM\\压接件\\order_opt_results_qwen2_5_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 17,
+          "best_accuracy": 0.7058823529411765,
+          "best_avg_questions": 1.6470588235294117,
+          "best_order": [
+            "connector",
+            "pin",
+            "gold_finger"
+          ],
+          "best_order_named": [
+            "connector(压接器)",
+            "pin(针体)",
+            "gold_finger(金手指)"
+          ]
+        },
+        "结构件": {
+          "report_path": "D:\\VLM\\结构件\\order_opt_results_qwen2_5_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 20,
+          "best_accuracy": 0.6,
+          "best_avg_questions": 1.75,
+          "best_order": [
+            "mount_hole",
+            "terminal",
+            "wire"
+          ],
+          "best_order_named": [
+            "mount_hole(安装孔)",
+            "terminal(端子)",
+            "wire(导线)"
+          ]
+        },
+        "板材外观": {
+          "report_path": "D:\\VLM\\板材外观\\order_opt_results_qwen2_5_vl_32b_instruct_20260331\\order_optimization_report.json",
+          "images_used": 19,
+          "best_accuracy": 0.3157894736842105,
+          "best_avg_questions": 3.8421052631578947,
+          "best_order": [
+            "burn",
+            "contam",
+            "deform",
+            "bubble",
+            "conductor",
+            "edge_delam"
+          ],
+          "best_order_named": [
+            "burn(烧痕)",
+            "contam(污染)",
+            "deform(变形)",
+            "bubble(气泡)",
+            "conductor(导体)",
+            "edge_delam(板边分层)"
+          ]
+        }
+      }
+    }
+  },
+  "pipeline_results": {
+    "val_size": 18,
+    "results": {
+      "qwen3-vl-8b-thinking": {
+        "oracle_coarse": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.5555555555555556
+        },
+        "CNN-Coarse Baseline": {
+          "coarse_correct_rate": 0.8888888888888888,
+          "hierarchical_path_accuracy": 0.4444444444444444
+        },
+        "Ours Coarse Router": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.5555555555555556
+        }
+      },
+      "qwen3-vl-8b-instruct": {
+        "oracle_coarse": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.9444444444444444
+        },
+        "CNN-Coarse Baseline": {
+          "coarse_correct_rate": 0.8888888888888888,
+          "hierarchical_path_accuracy": 0.8333333333333334
+        },
+        "Ours Coarse Router": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.9444444444444444
+        }
+      },
+      "qwen2.5-vl-7b-instruct": {
+        "oracle_coarse": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.6666666666666666
+        },
+        "CNN-Coarse Baseline": {
+          "coarse_correct_rate": 0.8888888888888888,
+          "hierarchical_path_accuracy": 0.6111111111111112
+        },
+        "Ours Coarse Router": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.6666666666666666
+        }
+      },
+      "qwen3-vl-32b-thinking": {
+        "oracle_coarse": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.8333333333333334
+        },
+        "CNN-Coarse Baseline": {
+          "coarse_correct_rate": 0.8888888888888888,
+          "hierarchical_path_accuracy": 0.7222222222222222
+        },
+        "Ours Coarse Router": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.8333333333333334
+        }
+      },
+      "qwen3-vl-32b-instruct": {
+        "oracle_coarse": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.8888888888888888
+        },
+        "CNN-Coarse Baseline": {
+          "coarse_correct_rate": 0.8888888888888888,
+          "hierarchical_path_accuracy": 0.7777777777777778
+        },
+        "Ours Coarse Router": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.8888888888888888
+        }
+      },
+      "qwen2.5-vl-32b-instruct": {
+        "oracle_coarse": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.3888888888888889
+        },
+        "CNN-Coarse Baseline": {
+          "coarse_correct_rate": 0.8888888888888888,
+          "hierarchical_path_accuracy": 0.3888888888888889
+        },
+        "Ours Coarse Router": {
+          "coarse_correct_rate": 1.0,
+          "hierarchical_path_accuracy": 0.3888888888888889
+        }
+      }
+    }
+  },
+  "ablation_summary": [
+    {
+      "group": "Pure CNN Baselines",
+      "name": "ResNet18 finetune",
+      "note": "pretrained backbone + frozen-start finetune",
+      "train_accuracy": 0.9863013698630136,
+      "val_accuracy": 0.8888888888888888,
+      "macro_f1": 0.8857142857142858,
+      "balanced_acc": 0.9,
+      "correct": 16,
+      "total": 18,
+      "misclassified": [
+        {
+          "path": "D:\\VLM\\板材外观\\变形\\367.png",
+          "true_label": "板材外观",
+          "predicted_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\安装孔\\655.png",
+          "true_label": "结构件",
+          "predicted_label": "THD"
+        }
+      ]
+    },
+    {
+      "group": "Pure CNN Baselines",
+      "name": "EfficientNetV2-S finetune",
+      "note": "pretrained backbone + frozen-start finetune",
+      "train_accuracy": 1.0,
+      "val_accuracy": 0.7777777777777778,
+      "macro_f1": 0.7761904761904762,
+      "balanced_acc": 0.8,
+      "correct": 14,
+      "total": 18,
+      "misclassified": [
+        {
+          "path": "D:\\VLM\\SMD\\SMD旋出\\76.png",
+          "true_label": "SMD",
+          "predicted_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\变形\\367.png",
+          "true_label": "板材外观",
+          "predicted_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\安装孔\\655.png",
+          "true_label": "结构件",
+          "predicted_label": "THD"
+        },
+        {
+          "path": "D:\\VLM\\SMD\\SMD受扰焊点\\663.png",
+          "true_label": "SMD",
+          "predicted_label": "板材外观"
+        }
+      ]
+    },
+    {
+      "group": "Hybrid Router Ablations",
+      "name": "Single backbone: ResNet18 features",
+      "note": "logreg, TTA flips, no handcrafted, no post rules",
+      "train_accuracy": 1.0,
+      "val_accuracy": 0.7777777777777778,
+      "macro_f1": 0.7857142857142858,
+      "balanced_acc": 0.7833333333333333,
+      "correct": 14,
+      "total": 18,
+      "misclassified": [
+        {
+          "path": "D:\\VLM\\压接件\\金手指\\601.png",
+          "true_label": "压接件",
+          "predicted_label": "板材外观"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\变形\\367.png",
+          "true_label": "板材外观",
+          "predicted_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\结构件\\安装孔\\655.png",
+          "true_label": "结构件",
+          "predicted_label": "板材外观"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\污染\\717.png",
+          "true_label": "板材外观",
+          "predicted_label": "压接件"
+        }
+      ]
+    },
+    {
+      "group": "Hybrid Router Ablations",
+      "name": "Single backbone: EfficientNetV2-S features",
+      "note": "logreg, TTA flips, no handcrafted, no post rules",
+      "train_accuracy": 1.0,
+      "val_accuracy": 0.8333333333333334,
+      "macro_f1": 0.8377777777777776,
+      "balanced_acc": 0.8333333333333333,
+      "correct": 15,
+      "total": 18,
+      "misclassified": [
+        {
+          "path": "D:\\VLM\\SMD\\SMD旋出\\76.png",
+          "true_label": "SMD",
+          "predicted_label": "板材外观"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\变形\\367.png",
+          "true_label": "板材外观",
+          "predicted_label": "结构件"
+        },
+        {
+          "path": "D:\\VLM\\THD\\THD元件损伤\\342.png",
+          "true_label": "THD",
+          "predicted_label": "SMD"
+        }
+      ]
+    },
+    {
+      "group": "Hybrid Router Ablations",
+      "name": "Dual backbone fusion",
+      "note": "resnet18 + efficientnet_v2_s, logreg, TTA flips",
+      "train_accuracy": 1.0,
+      "val_accuracy": 0.8333333333333334,
+      "macro_f1": 0.8314285714285713,
+      "balanced_acc": 0.8333333333333333,
+      "correct": 15,
+      "total": 18,
+      "misclassified": [
+        {
+          "path": "D:\\VLM\\SMD\\SMD旋出\\76.png",
+          "true_label": "SMD",
+          "predicted_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\板材外观\\变形\\367.png",
+          "true_label": "板材外观",
+          "predicted_label": "压接件"
+        },
+        {
+          "path": "D:\\VLM\\THD\\THD元件损伤\\342.png",
+          "true_label": "THD",
+          "predicted_label": "SMD"
+        }
+      ]
+    },
+    {
+      "group": "Hybrid Router Ablations",
+      "name": "Dual backbone + handcrafted",
+      "note": "fusion + handcrafted features, no post rules",
+      "train_accuracy": 1.0,
+      "val_accuracy": 0.9444444444444444,
+      "macro_f1": 0.9428571428571428,
+      "balanced_acc": 0.95,
+      "correct": 17,
+      "total": 18,
+      "misclassified": [
+        {
+          "path": "D:\\VLM\\板材外观\\变形\\367.png",
+          "true_label": "板材外观",
+          "predicted_label": "压接件"
+        }
+      ]
+    },
+    {
+      "group": "Hybrid Router Ablations",
+      "name": "Dual backbone + handcrafted + post rules",
+      "note": "full hybrid router",
+      "train_accuracy": 0.9452054794520548,
+      "val_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "balanced_acc": 1.0,
+      "correct": 18,
+      "total": 18,
+      "misclassified": []
+    }
+  ]
+}
